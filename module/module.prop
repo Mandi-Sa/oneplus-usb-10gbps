@@ -1,0 +1,6 @@
+id=oneplus_usb_10g
+name=OnePlus USB 10Gbps Unlocker
+version=v1.0.0
+versionCode=100
+author=阿菌•未霜
+description=KernelSU/APatch/Magisk；面向 OnePlus / OPLUS（SM8750）的 USB 3.2 Gen 2（10Gbps）解锁模块，自动审计高通 dwc3 设备树并基于本机内核镜像与 dwc3-msm.ko 动态合成驱动，不支持即跳过，禁用或卸载后恢复原厂 5Gbps

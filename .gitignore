@@ -1,0 +1,7 @@
+dist/
+build/
+module/bin/
+.DS_Store
+*_host
+*.exe
+*.dSYM/
